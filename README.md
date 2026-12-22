@@ -12,12 +12,11 @@ High-Performance and Sustainable Pavement Maintenance: Waterborne Polyurethane/S
 
 ## Supplemental Files
 
-This repository contains the supplemental figures and tables
-associated with the above manuscript.
+This repository contains the supplemental figures and tables associated with the above manuscript.
 
 | File | Contents | Format |
 |------|----------|--------|
-| [Supplemental Figures](./Supplemental_Figures.pdf) | Figs. S1–S5 | PDF |
+| [Supplemental Figures](./Supplemental_Figures.pdf) | Figs. S1–S7 | PDF |
 | [Supplemental Tables](./Supplemental_Tables.pdf) | Tables S1–S7 | PDF |
 
 ## Overview of Supplemental Figures
@@ -26,7 +25,9 @@ associated with the above manuscript.
 - **Fig. S2.** Principles of rheological, bonding strength, and mechanical property tests for asphalt.
 - **Fig. S3.** Flowchart of the experimental design and measurement procedures.
 - **Fig. S4.** Reliability evaluation of the prediction model for penetration at 25 °C.
-- **Fig. S5.** Gradation curve of the CMUTO.
+- **Fig. S5.** Interfacial failure characteristics of different emulsified asphalts after pull-off testing.
+- **Fig. S6.** Neck formation and propagation in WEA15 during tensile testing.
+- **Fig. S7.** Gradation curve of the CMUTO.
 
 ## Overview of Supplemental Tables
 
